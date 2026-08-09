@@ -1,5 +1,10 @@
 # whybig
 
+[![CI](https://github.com/sophie-nguyenthuthuy/whybig/actions/workflows/ci.yml/badge.svg)](https://github.com/sophie-nguyenthuthuy/whybig/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/whybig.svg)](https://pypi.org/project/whybig/)
+[![Python](https://img.shields.io/pypi/pyversions/whybig.svg)](https://pypi.org/project/whybig/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **"Why is this so big?"** — point it at a Docker image, a Python wheel, a model
 checkpoint, a JS bundle, or a git repo. Get a treemap plus ranked culprits and
 concrete fixes.
@@ -88,4 +93,4 @@ python3 -m pytest tests/ -q
 
 ## License
 
-MIT
+[MIT](LICENSE)

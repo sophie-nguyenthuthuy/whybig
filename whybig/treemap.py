@@ -104,7 +104,7 @@ function render(){
     i===stack.length-1
       ? `<b>${n.name}</b>`
       : `<a data-i="${i}">${n.name}</a>`
-  ).join(' / ');
+  ).join(' &#8250; ');
   crumb.querySelectorAll('a').forEach(a=>a.onclick=()=>{
     stack=stack.slice(0,+a.dataset.i+1); render();
   });
